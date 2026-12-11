@@ -1,0 +1,23 @@
+{
+  "version": "0.5.1",
+  "commit_hash": "522b1b96fe48102aa10398b78cf2165d95777761",
+  "source": "https://github.com/globo-agentic-lab/globo-agentic-framework.git",
+  "installed_at": "2026-12-11T18:51:48.088154+00:00",
+  "managed_dirs": [
+    "architecture",
+    "design-system",
+    "development",
+    "devops",
+    "documentation",
+    "governance",
+    "product",
+    "security",
+    "templates",
+    "scripts",
+    "schemas"
+  ],
+  "managed_files": [
+    "MATURITY.md",
+    "VERSION"
+  ]
+}

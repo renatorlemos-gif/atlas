@@ -1,6 +1,23 @@
+---
+id: US-001
+type: user-story
+title: "[Título da História]"
+status: Draft
+version: 1.0.0
+owner: "[Product Owner]"
+created_at: "YYYY-MM-DD"
+updated_at: "YYYY-MM-DD"
+trace:
+  feature: "docs/features/FEAT-001-<slug>.md"
+  prd: "docs/product/PRD-001-<slug>.md"
+  requirements: []
+  adrs: []
+  user_journeys: []
+  feedback: ""
+---
 # US-00X — [Título da História]
 
-> **Instrução de Nomenclatura:** Avalie adicionar um sufixo descritivo ao nome do arquivo para facilitar a busca (ex: `US-001-user-login.md`).
+> **Instrução de Nomenclatura:** O nome do arquivo DEVE incluir um sufixo descritivo (slug) (ex: `US-001-user-login.md`).
 
 ## 1. User Story
 **Como** [tipo de usuário/persona],
@@ -28,6 +45,12 @@
 - (Blockers ou histórias antecedentes necessárias)
 
 ## 7. Rastreabilidade
-- **Feature:** [FEAT-XXX / Link]
-- **PRD:** [Link]
+> **Regra de Portabilidade:** Utilize exclusivamente caminhos relativos ao repositório (ex: `../features/FEAT-001-<slug>.md`). **Nunca** utilize URIs locais (`file:///...`).
+
+- **Feature:** [FEAT-XXX / Link relativo]
+- **PRD:** [Link relativo]
 - **Requirements:** [RF-XXX, RN-XXX]
+- **Feedback (Opcional — se derivada de pós-entrega):** [FB-FEAT-XXX / Link relativo]
+
+## 8. Status
+[Draft | Ready | In_Progress | Done | Obsoleto]

@@ -1,6 +1,19 @@
+---
+id: ADR-001
+type: adr
+title: "[Título Curto da Decisão]"
+status: Draft
+version: 1.0.0
+owner: "[Tech Lead / Architect]"
+created_at: "YYYY-MM-DD"
+updated_at: "YYYY-MM-DD"
+trace:
+  prd: "docs/product/PRD-001-<slug>.md"
+  features: []
+---
 # ADR-[XXX]: [Título Curto da Decisão]
 
-> **Instrução de Nomenclatura:** Para facilitar o entendimento do histórico, avalie adicionar um sufixo descritivo ao nome do arquivo (ex: `ADR-001-selecao-banco.md`).
+> **Instrução de Nomenclatura:** O nome do arquivo DEVE incluir um sufixo descritivo (slug) (ex: `ADR-001-selecao-banco.md`).
 
 ## 1. Contexto e Problema
 (Descreva o problema arquitetural ou técnico que precisa ser resolvido. Qual é a restrição ou necessidade que motivou esta decisão?)
@@ -21,5 +34,7 @@
 * **Negativas / Riscos:** (Quais problemas estamos aceitando criar ou teremos que mitigar no futuro?)
 
 ## 5. Rastreabilidade
-* **PRD Relacionado:** [Link para o PRD]
-* **Status:** [Draft | Proposed | Approved | Superseded]
+> **Regra de Portabilidade:** Utilize exclusivamente caminhos relativos ao repositório (ex: `../product/PRD-001-<slug>.md`). **Nunca** utilize URIs locais (`file:///...`).
+
+* **PRD Relacionado:** [Link relativo para o PRD]
+* **Status:** [Draft | Proposed | Approved | Superseded | Obsoleto]

@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://globo.com/schemas/security-review.schema.json",
+  "title": "Security Review Frontmatter Schema",
+  "type": "object",
+  "required": ["id", "type", "title", "status", "version", "owner", "created_at", "updated_at", "trace"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^SEC-\\d{3}$"
+    },
+    "type": {
+      "type": "string",
+      "const": "security-review"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Draft", "In-Review", "Approved", "Changes-Requested", "Obsoleto"]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "trace": {
+      "type": "object",
+      "required": ["prd"],
+      "properties": {
+        "prd": { "type": "string" },
+        "adrs": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "data_models": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "features": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

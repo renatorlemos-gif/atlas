@@ -1,0 +1,30 @@
+name: Artifact Schema & Naming Lint
+
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'templates/**'
+
+jobs:
+  artifact-lint:
+    name: Deterministic Artifact Linter
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Deterministic Artifact Linter
+        env:
+          PYTHONUNBUFFERED: '1'
+        run: |
+          # Validação determinística de Schemas JSON, YAML Frontmatter, Slugs (DEC-024) e Rastreabilidade
+          python .ai-standards/scripts/lint_artifacts.py --root .

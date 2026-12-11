@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://globo.com/schemas/feature.schema.json",
+  "title": "Feature Definition Frontmatter Schema",
+  "type": "object",
+  "required": ["id", "type", "title", "status", "version", "owner", "created_at", "updated_at", "trace"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^FEAT-\\d{3}$"
+    },
+    "type": {
+      "type": "string",
+      "const": "feature"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Draft", "Triaged", "Approved", "Done", "Obsoleto"]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "trace": {
+      "type": "object",
+      "required": ["prd", "requirements", "adrs", "user_journeys"],
+      "properties": {
+        "prd": { "type": "string" },
+        "requirements": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "adrs": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "data_models": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "user_journeys": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

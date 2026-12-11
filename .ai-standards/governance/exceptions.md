@@ -21,9 +21,12 @@ Toda exceção de projeto deve ser registrada em um documento específico no rep
 5. **Responsável pela aprovação:** (Pessoa nomeada, tipicamente o PO ou líder técnico).
 6. **Medidas compensatórias:** (O que está sendo feito para mitigar o impacto. Ex: "Todas as regras de negócio serão documentadas diretamente na User Story").
 
-## 4. Aprovação e Visibilidade
+## 4. Aprovação, Overlay Local (`.ai-standards.local/`) e Visibilidade
 
-A exceção entra em vigor tão logo seja documentada e aprovada pelo responsável no projeto consumidor.
+A exceção ou especificidade local entra em vigor tão logo seja incluída e aprovada pelo responsável no projeto consumidor:
+
+1. **Especificidades de Domínio, Stack ou Design System (`.ai-standards.local/`):** Basta incluir os arquivos `.md` específicos do projeto dentro de `.ai-standards.local/` (seja espelhando o caminho de `.ai-standards/`, como `.ai-standards.local/design-system/visual-identity.md`, ou adicionando qualquer `.md` customizado na pasta). O comando `ai_standards.py update` preserva integralmente essa pasta, e tanto os agentes locais quanto os Reviewers de CI (`_review_core.py`) varrem automaticamente `.ai-standards.local/` atribuindo precedência sobre `.ai-standards/`.
+2. **Desvios Pontuais de Processo (`docs/governance/exceptions.md`):** Registrados conforme a estrutura da seção 3.
 
 **Agentes de IA e ferramentas de validação:**
-Ao validarem a consistência de um projeto consumidor em relação a este framework, os agentes devem analisar primeiro o registro local de exceções do projeto. Se encontrarem o desvio documentado e aprovado, não devem relatar a variação como uma "não conformidade" em suas saídas de erro.
+Ao atuarem ou validarem a consistência de um projeto consumidor em relação a este framework, os agentes e Reviewers de CI analisam primeiro o diretório `.ai-standards.local/` e o registro `docs/governance/exceptions.md`. As diretrizes lá encontradas prevalecem automaticamente sobre os standards genéricos (respeitados os contratos estruturais mínimos do `lint_artifacts.py` e as travas inegociáveis de Segurança/AppSec).

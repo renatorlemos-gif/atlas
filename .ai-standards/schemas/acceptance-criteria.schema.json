@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://globo.com/schemas/acceptance-criteria.schema.json",
+  "title": "Acceptance Criteria Frontmatter Schema",
+  "type": "object",
+  "required": ["id", "type", "title", "status", "version", "owner", "created_at", "updated_at", "trace"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^AC-\\d{3}$"
+    },
+    "type": {
+      "type": "string",
+      "const": "acceptance-criteria"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Draft", "Ready", "Approved", "Obsoleto"]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "trace": {
+      "type": "object",
+      "required": ["user_story"],
+      "properties": {
+        "user_story": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

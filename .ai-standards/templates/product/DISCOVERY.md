@@ -1,3 +1,15 @@
+---
+id: DISC-001
+type: discovery
+title: "[Nome da Iniciativa/Descoberta]"
+status: Draft
+version: 1.0.0
+owner: "[Nome ou Papel do Responsável]"
+created_at: "YYYY-MM-DD"
+updated_at: "YYYY-MM-DD"
+trace:
+  inputs: []
+---
 # Discovery Document
 
 ## 1. Contexto de Negócio
@@ -27,7 +39,7 @@
 - (Incertezas críticas que ainda precisam de decisão)
 
 ## 9. Próximos Passos
-- (Ação requerida para avançar para a fase de Requirements)
+- (Ação requerida para avançar para a fase de PRD / Concepção)
 
 ## 10. Rastreabilidade
-- **Origem:** (Link para o ticket, OKR ou e-mail que originou a iniciativa)
+- **Origem / Insumos Brutos:** (Links relativos para arquivos em `docs/product/inputs/`, tickets ou e-mails de origem)

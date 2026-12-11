@@ -22,7 +22,7 @@ O fluxo de revisão segue 6 etapas inegociáveis:
 2. **Solicitação de Revisão:** 
    O PR é direcionado para os revisores adequados. Esta atribuição é baseada na criticidade do escopo e competência necessária.
 3. **Revisão Inicial (Auditoria de Baseline):** 
-   O(s) revisor(es) verifica(m) a qualidade e a conformidade do diff utilizando os `coding-standards.md` e a **Regra de Ouro da Rastreabilidade** (checando o código vs requisitos `.md`). Verifica-se legibilidade, arquitetura, segurança superficial e manutenibilidade.
+   O(s) revisor(es) verifica(m) a qualidade e a conformidade do diff utilizando os `coding-standard.md` e a **Regra de Ouro da Rastreabilidade** (checando o código vs requisitos `.md`). Verifica-se legibilidade, arquitetura, segurança superficial e manutenibilidade.
 4. **Comentários e Discussões:** 
    O revisor deve prover um feedback técnico rigoroso. A linguagem deve ser técnica, neutra e sem ambiguidades subjetivas, focada sempre na estrutura e nas melhores práticas documentadas da organização. O revisor deve justificar e apresentar os caminhos esperados, com uma abordagem construtiva.
 5. **Iterações:** 

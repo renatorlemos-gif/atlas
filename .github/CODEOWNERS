@@ -1,0 +1,15 @@
+# ==============================================================================
+# GLOBO AGENTIC FRAMEWORK - CODEOWNERS
+# ==============================================================================
+# Governança de Padrões e Templates Normativos:
+# Qualquer alteração no cache do framework (.ai-standards/), no manifesto de
+# agentes (AGENTS.md) ou neste próprio arquivo requer aprovação obrigatória
+# do Guardião da Arquitetura / Tech Lead.
+#
+# Substitua ou complemente @globo-agentic-lab pelo handle do seu time de governança.
+# ==============================================================================
+
+/.ai-standards/                           @globo-agentic-lab
+/AGENTS.md                                @globo-agentic-lab
+/.github/CODEOWNERS                       @globo-agentic-lab
+/.github/workflows/github-action-*.yml    @globo-agentic-lab

@@ -17,6 +17,7 @@ Tratar a documentação como código (Documentation-as-Code) garante que as espe
 - **Formato:** Arquivos Markdown (`.md`).
 - **Versionamento:** Git. Todas as mudanças passam por controle de versão.
 - **Rastreabilidade:** O uso de IDs (ex: RF-001, US-042) deve ser mantido em links, tanto entre artefatos `.md` quanto em referências em commits e ferramentas operacionais.
+- **Links Relativos e Portabilidade (Proibido `file:///`):** Todas as referências cruzadas e links entre artefatos, código ou insumos dentro do repositório DEVEM utilizar exclusivamente caminhos relativos ao repositório (ex: `../product/PRD-001-slug.md` ou `docs/product/PRD-001-slug.md`). É **estritamente proibido** utilizar URIs absolutas de máquina local (`file:///...`, `C:\...`, `/Users/...`) dentro de arquivos versionados no Git.
 
 ## 4. Idioma e Convenções
 
@@ -24,7 +25,8 @@ Para manter a clareza e facilitar a interoperabilidade entre as equipes:
 
 1. **Conteúdo:** O texto dos documentos deve ser escrito em **Português do Brasil (PT-BR)** por padrão.
 2. **Termos Técnicos:** Termos consolidados da indústria devem permanecer em **inglês** para evitar traduções confusas (ex: *Acceptance Criteria*, *Given/When/Then*, *User Story*, *Product Backlog*, *PRD*).
-3. **Arquitetura de Pastas e Arquivos:** Nomes de diretórios, arquivos e IDs devem obrigatoriamente estar em **inglês** e utilizar *kebab-case* (ex: `user-stories/US-001-login-flow.md`).
+3. **Arquitetura de Pastas e Arquivos:** Nomes de diretórios, arquivos e IDs de artefatos canônicos devem obrigatoriamente estar em **inglês** e utilizar *kebab-case* (ex: `user-stories/US-001-login-flow.md`).
+   - **Exceção para Insumos Brutos (`docs/product/inputs/`):** Arquivos originais de negócio depositados na pasta `docs/product/inputs/` (atas, planilhas exportadas, transcrições e descritivos brutos) preservam sua nomenclatura original de recebimento e estão isentos da obrigatoriedade de idioma inglês, *kebab-case* e YAML Frontmatter. Contudo, insumos brutos servem apenas como fonte primária e **não substituem** a geração dos artefatos canônicos (`DISCOVERY.md` e `PRD-<numero>-<slug>.md`).
 
 ## 5. Obsolescência
 

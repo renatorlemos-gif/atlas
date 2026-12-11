@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://globo.com/schemas/user-journey.schema.json",
+  "title": "User Journey Frontmatter Schema",
+  "type": "object",
+  "required": ["id", "type", "title", "status", "version", "owner", "created_at", "updated_at", "trace"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^UJ-\\d{3}$"
+    },
+    "type": {
+      "type": "string",
+      "const": "user-journey"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Draft", "Review", "Approved", "Obsoleto"]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "trace": {
+      "type": "object",
+      "required": ["prd", "features"],
+      "properties": {
+        "prd": { "type": "string" },
+        "features": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

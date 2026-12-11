@@ -1,6 +1,19 @@
-# UX-[XXX]: Jornada de [Nome da Funcionalidade]
+---
+id: UJ-001
+type: user-journey
+title: "Jornada de [Nome da Funcionalidade]"
+status: Draft
+version: 1.0.0
+owner: "[Product Designer / UX]"
+created_at: "YYYY-MM-DD"
+updated_at: "YYYY-MM-DD"
+trace:
+  prd: "docs/product/PRD-001-<slug>.md"
+  features: []
+---
+# UJ-[XXX]: Jornada de [Nome da Funcionalidade]
 
-> **Instrução de Nomenclatura:** Se houver múltiplas jornadas no projeto, avalie adicionar um sufixo descritivo ao arquivo (ex: `UJ-001-fluxo-checkout.md`).
+> **Instrução de Nomenclatura:** O nome do arquivo DEVE incluir o prefixo `UJ-` e um sufixo descritivo (slug) (ex: `UJ-001-fluxo-checkout.md`).
 
 ## 1. Objetivo da Jornada
 (O que o usuário deseja alcançar neste fluxo específico? Como ele entra e como ele sai desta jornada?)
@@ -19,9 +32,11 @@
 * **Queda de Conexão/API offline:** Exibir modal de "Tente novamente mais tarde" sem perder os dados preenchidos.
 
 ## 5. Assets e Referências Visuais
-* **Link do Figma / Mockup:** [Inserir URL, se aplicável]
-* **Protótipo Funcional (Código):** [Inserir caminho local, ex: `docs/prototypes/pagamentos/index.jsx` ou link do Storybook]
+> **Regra de Portabilidade:** Para arquivos versionados no repositório, utilize exclusivamente caminhos relativos (ex: `../prototypes/<feature>/index.html`). **Nunca** utilize URIs locais (`file:///...`).
+
+* **Link do Figma / Mockup:** [Inserir URL externa HTTPS, se aplicável]
+* **Protótipo Funcional (Código):** [Inserir caminho relativo, ex: `../prototypes/pagamentos/index.jsx` ou link do Storybook]
 
 ## 6. Rastreabilidade
-* **PRD Relacionado:** [Link para o PRD]
-* **Status:** [Draft | Review | Approved]
+* **PRD Relacionado:** [Link relativo para o PRD, ex: `../product/PRD-001-<slug>.md`]
+* **Status:** [Draft | Review | Approved | Obsoleto]
